@@ -79,4 +79,4 @@ echo '{"tool_name":"Bash","tool_input":{"command":"cat .env"},"cwd":"."}' | node
 
 ## License
 
-MIT. Made by [Ahmad Shayan](https://ahmadshayan.com).
+MIT. Made by [Ahmad Shayan](https://ahmasoft.com/about).
